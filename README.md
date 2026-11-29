@@ -28,11 +28,12 @@ The dataset contains customer information related to services, account details, 
 
 ## Project Structure
 
+```text
 telco-customer-churn/
 ├── Telco-Customer-Churn.csv
 ├── telco_customer_churn.ipynb
 └── README.md
-
+```
 
 ## Conclusion
 This project provided hands-on experience with exploratory data analysis, data preprocessing, classification modeling, and evaluating machine learning models to understand customer churn patterns.
